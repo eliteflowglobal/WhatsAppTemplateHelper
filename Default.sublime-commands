@@ -1,0 +1,10 @@
+[
+    {
+        "caption": "WhatsApp Template Helper: Check Placeholders",
+        "command": "whatsapp_template_check"
+    },
+    {
+        "caption": "WhatsApp Template Helper: Insert Next Placeholder",
+        "command": "whatsapp_template_insert_placeholder"
+    }
+]
